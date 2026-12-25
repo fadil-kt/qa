@@ -1,6 +1,6 @@
 # QA and Security Test Automation
 
-[![QA Automation CI](https://github.com/fadilfkt/qa/actions/workflows/ci.yml/badge.svg)](https://github.com/fadilfkt/qa/actions/workflows/ci.yml)
+[![QA Automation CI](https://github.com/fadil-kt/qa/actions/workflows/ci.yml/badge.svg)](https://github.com/fadil-kt/qa/actions/workflows/ci.yml)
 
 A Playwright and TypeScript framework with **106 automated tests** for the UI, API and security of public demo applications.
 
@@ -39,7 +39,7 @@ utils/               Settings, schemas and security helpers
 Requires Node.js 18 or later.
 
 ```bash
-git clone https://github.com/fadilfkt/qa.git
+git clone https://github.com/fadil-kt/qa.git
 cd qa
 npm ci
 npx playwright install
